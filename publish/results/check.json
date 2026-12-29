@@ -1,11 +1,7 @@
 {
- "request_id": "setup-1",
+ "request_id": "yt-check-1",
  "youtube": {
-  "status": "failed",
-  "error": "Fail: missing GitHub secret YT_CLIENT_ID"
- },
- "instagram": {
-  "status": "failed",
-  "error": "Fail: missing GitHub secret IG_ACCESS_TOKEN"
+  "status": "ok",
+  "account": "Exhibit Red History"
  }
 }
