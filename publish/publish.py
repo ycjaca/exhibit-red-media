@@ -76,6 +76,20 @@ def ig_check():
     return t, me["user_id"], me["username"]
 
 
+def wait_processed(t, vid):
+    """Shorts only accept a custom thumbnail once processing has succeeded."""
+    state = None
+    for _ in range(30):
+        items = call(YT + "videos?part=processingDetails&id=" + vid, t)[0].get("items", [])
+        state = items[0].get("processingDetails", {}).get("processingStatus") if items else None
+        if state == "succeeded":
+            return
+        if state in ("failed", "terminated"):
+            break
+        time.sleep(20)
+    raise Fail(f"video is uploaded but the thumbnail was not set; processing status: {state}")
+
+
 def post_youtube(ep, req):
     t, _ = yt_check()
     video = (ROOT / f"{ep}.mp4").read_bytes()
@@ -97,6 +111,7 @@ def post_youtube(ep, req):
     res = {"status": "published", "url": "https://www.youtube.com/shorts/" + vid,
            "privacy": out.get("status", {}).get("privacyStatus")}
     try:
+        wait_processed(t, vid)
         call(YT_UP + "thumbnails/set?uploadType=media&videoId=" + vid, t,
              data=(ROOT / f"{ep}.jpg").read_bytes(), headers={"Content-Type": "image/jpeg"})
     except Exception as e:
