@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = "https://raw.githubusercontent.com/ycjaca/exhibit-red-media/main/"
-IG = "https://graph.instagram.com/v25.0/"
+IG = "https://graph.facebook.com/v26.0/"  # Instagram API with Unified Login
 YT = "https://www.googleapis.com/youtube/v3/"
 YT_UP = "https://www.googleapis.com/upload/youtube/v3/"
 IG_USERNAME = "exhibitredhistory"
@@ -69,11 +69,12 @@ def yt_check():
 
 def ig_check():
     t = need("IG_ACCESS_TOKEN")
-    me = call(IG + "me?fields=user_id,username", t)[0]
-    me = me["data"][0] if "data" in me else me
-    if me.get("username") != IG_USERNAME:
-        raise Fail(f"Instagram token is for the wrong account: {me.get('username')}")
-    return t, me["user_id"], me["username"]
+    # With Unified Login the token belongs to a system user, so list the accounts shared with it.
+    accounts = call(IG + "me/assigned_instagram_accounts?fields=id,username", t)[0].get("data", [])
+    for a in accounts:
+        if a.get("username") == IG_USERNAME:
+            return t, a["id"], a["username"]
+    raise Fail(f"Instagram token does not cover {IG_USERNAME}; it covers: {[a.get('username') for a in accounts]}")
 
 
 def wait_processed(t, vid):
