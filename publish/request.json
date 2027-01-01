@@ -1,22 +1,21 @@
 {
  "mode": "publish",
- "request_id": "ep13-20270101T063849Z",
- "episode": "ep13",
+ "request_id": "ep14-20270101T143733Z",
+ "episode": "ep14",
  "platforms": [
   "youtube"
  ],
- "title": "This Drill Got Stuck. Then the Lake Above 50 People Disappeared.",
- "description": "In November 1980 an oil crew's drill jammed deep below Lake Peigneur, Louisiana. Within hours the lake had drained into the salt mine underneath, where about fifty people were working.\n\nExhibit No. 13: The stuck drill\n\nWHAT WE KNOW\n• On 20 November 1980, at about 4:40 am, the drill pipe jammed roughly 1,230 feet down. The crew tried to free it, then the rig began to tilt and they left\n• At 7:25 am the rig overturned. It vanished into water less than 11 feet deep\n• At about 8:10 am an electrician in the Jefferson Island salt mine saw a muddy stream carrying fuel drums. He flashed the power off and on three times, the signal to evacuate\n• Men on the 1,500-foot level had to go up to the 1,300-foot level, where the water had been seen, before they could reach the lift. By 9:00 am everyone was out, and nobody was hurt in the evacuation\n• The whirlpool grew to about a quarter of a mile wide and took in barges, trees and about 65 acres of land. The lake emptied in about three hours\n• The Delcambre Canal then flowed backwards for about two days and refilled the lake with salt water. Most of the sunken barges floated back up\n\nA NOTE ON ACCURACY\nMany accounts say the drill pierced the mine. The federal investigation could not confirm it: the workings were flooded and could not be inspected. Its report says the drill rig, long-term weakening of the salt around the mine, or both could have caused the collapse, and that the drill need not have entered the mine at all. We show the order of events, not a proven cause. Accounts differ on the number of people underground: the report lists 48 miners and 3 visitors. No people died, but three dogs were reported killed. \"Get out!\" is our dramatisation. The mine, the lift and the light switch are simplified, and the drill bit is painted red for this series.\n\nSOURCES\nMine Safety and Health Administration report, 1981: https://usminedisasters.miningquiz.com/saxsewell/1980_jefferson_island.pdf\nUniversity of Louisiana at Lafayette library: https://library.louisiana.edu/node/2548\n64 Parishes: https://64parishes.org/entry/lake-peigneur-drilling-accident\nLouisiana Tech University article: https://core.ac.uk/download/337613638.pdf\nDamn Interesting: https://www.damninteresting.com/lake-peigneur-the-swirling-vortex-of-doom/\nAmusing Planet: https://www.amusingplanet.com/2022/04/the-lake-peigneur-drilling-disaster.html\nUPI, 28 November 1980: https://www.upi.com/Archives/1980/11/28/Home-for-Thanksgiving/8679344235600/\nWikipedia, Lake Peigneur: https://en.wikipedia.org/wiki/Lake_Peigneur\n\n#history #shorts #louisiana",
+ "title": "This 46-Cent Chip Announced a Nuclear Attack. Then It Did It Again.",
+ "description": "In June 1980 a failing computer chip told American bomber command that Soviet missiles were on their way. Twice in three days, crews started their engines for a nuclear war that did not exist.\n\nExhibit No. 14: The 46-cent chip\n\nWHAT WE KNOW\n• Early on 3 June 1980 a display at Strategic Air Command showed 2 missiles launched from submarines. Seconds later it showed 200\n• Bomber and tanker crews were ordered to their aircraft and started the engines. No Strategic Air Command aircraft taxied or took off\n• The satellites and radars that watch for launches had seen nothing. The engines were shut down, and the alert ended after about half an hour\n• On 6 June engineers ran the system in the same configuration to find the error. The display showed 2,000 missiles, and the engines were started again\n• The fault was in a communications device at the NORAD command center. It constantly sent a message whose missile counts were normally zero, to show that the line worked. The failing chip put a 2 in place of some zeros\n• The message was then redesigned to report only on the state of the line, with no missile counts\n\nA NOTE ON ACCURACY\nSources agree on a failed chip, but not on every detail. A 1980 Senate report says the error was reproduced on 6 June and names the chip as the cause. A Defense Department memo of July 1980 says NORAD could not make the suspected circuit fail again under test, though outside experts confirmed the finding. Most sources give the price as 46 cents, one says 47. Other command posts showed different numbers, and that mismatch was one more clue that the alert was false. Crews stayed in their aircraft for a while after the engines were shut down. An airborne command post did take off in the Pacific on 3 June. The shout of \"Go! Go! Go!\" is our dramatisation. The screens, the wording on the paper messages and the machines are simplified, and the chip is painted red for this series.\n\nSOURCES\nUS Senate report on false alerts, 1980 (Hart and Goldwater): https://www.govinfo.gov/content/pkg/CPRT-96SPRT68531O/pdf/CPRT-96SPRT68531O.pdf\nState Department, Foreign Relations of the United States, documents 190, 194 and 202: https://history.state.gov/historicaldocuments/frus1977-80v04/d190\nhttps://history.state.gov/historicaldocuments/frus1977-80v04/d194\nhttps://history.state.gov/historicaldocuments/frus1977-80v04/d202\nNational Security Archive: https://nsarchive2.gwu.edu/nukevault/ebb371/\nRussian Strategic Nuclear Forces: https://russianforces.org/blog/2023/11/nuclear_weapons_ai_and_the_jun.shtml\nUnion of Concerned Scientists: https://blog.ucs.org/david-wright/how-could-a-failed-computer-chip-lead-to-nuclear-war/\nPBS NOVA: https://www.pbs.org/wgbh/nova/article/nuclear-false-alarms\nChristian Science Monitor, 30 October 1980: https://www.csmonitor.com/1980/1030/103032.html\n\n#history #shorts #coldwar",
  "tags": [
-  "lake peigneur",
+  "cold war history",
   "1980",
-  "louisiana history",
-  "salt mine",
-  "oil rig",
-  "whirlpool",
-  "sinkhole",
-  "jefferson island",
-  "mining history",
+  "false alarm",
+  "nuclear false alarm",
+  "norad",
+  "strategic air command",
+  "computer history",
+  "computer chip",
   "history shorts",
   "animated history"
  ]
